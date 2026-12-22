@@ -8,14 +8,14 @@
 ```
 
 ```console
-syan@debian:~$ whoami
+syan@sxnweb.fr:~$ whoami
 Syan. Dev autodidacte, étudiant à 42 Marseille.
 
-syan@debian:~$ cat now.txt
+syan@sxnweb.fr:~$ cat now.txt
 Du web, du C, des serveurs et un peu de hardware.
 Mes projets tournent sur un serveur posé chez moi.
 
-syan@debian:~$ sudo rm -rf doutes/
+syan@sxnweb.fr:~$ sudo rm -rf doutes/
 [sudo] Mot de passe de syan :
 ```
 
@@ -33,10 +33,6 @@ syan@debian:~$ sudo rm -rf doutes/
 <tr>
 <td align="center"><a href="https://github.com/SyanCode/SixM"><img src="assets/sixm.svg" width="56" height="56" alt="Logo SixM"></a></td>
 <td><b><a href="https://github.com/SyanCode/SixM">SixM</a></b><br>Multijoueur, mods et serveurs perso dans un seul launcher, dans l'esprit de FiveM.</td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/SyanCode/Cutweave"><img src="assets/cutweave.svg" width="56" height="56" alt="Logo Cutweave"></a></td>
-<td><b><a href="https://github.com/SyanCode/Cutweave">Cutweave</a></b><br>Du montage vidéo automatique sur Windows, 100 % local et sans aucune IA.</td>
 </tr>
 </table>
 
@@ -69,10 +65,9 @@ npx github:SyanCode/GitWrapped
 </table>
 
 - **YouTube** : Backslash Sy, l'informatique expliquée simplement
-- **Twitch** : [Syxxnn_](https://twitch.tv/Syxxnn_)
 - **Instagram** : [syan.hb](https://instagram.com/syan.hb)
 
 ```console
-syan@debian:~$ exit
+syan@sxnweb.fr:~$ exit
 Il y a des tâches en cours.
 ```
