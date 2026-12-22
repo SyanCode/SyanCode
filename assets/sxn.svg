@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="SXN Web">
+  <defs><mask id="sxn-cut" maskUnits="userSpaceOnUse" x="-40" y="-10" width="200" height="60"><rect x="-40" y="-10" width="200" height="60" fill="#fff"/><rect x="-40" y="12.4" width="200" height="2.2" fill="#000"/><rect x="-40" y="25.4" width="200" height="2.2" fill="#000"/></mask></defs>
+  <rect width="64" height="64" rx="14" fill="#0c0c0b"/>
+  <g transform="translate(30.5 17.6) scale(0.72)">
+    <g transform="skewX(-14)">
+    <path d="M30 4L10 4L4 10L4 17L7 20L27 20L30 23L30 30L24 36L4 36" stroke="#ece8df" stroke-width="8" mask="url(#sxn-cut)"/>
+    <rect x="-26" y="12.4" width="22" height="2.2" fill="#ff5a1f"/><rect x="-16" y="25.4" width="12" height="2.2" fill="#ff5a1f"/>
+  </g>
+  </g>
+</svg>

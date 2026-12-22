@@ -1,19 +1,78 @@
+```diff
++  ██╗     ███████╗██╗   ██╗
++  ╚██╗    ██╔════╝╚██╗ ██╔╝
++   ╚██╗   ███████╗ ╚████╔╝
++    ╚██╗  ╚════██║  ╚██╔╝
++     ╚██╗ ███████║   ██║
++      ╚═╝ ╚══════╝   ╚═╝
+```
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/syan.hb) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:syan@sxnweb.fr) 
+```console
+syan@debian:~$ whoami
+Syan. Dev autodidacte, étudiant à 42 Marseille.
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![OVH](https://img.shields.io/badge/ovh-%23123F6D.svg?style=for-the-badge&logo=ovh&logoColor=#123F6D) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=for-the-badge&logo=Puppeteer&logoSize=auto&logoColor=black) ![Tampermonkey](https://img.shields.io/badge/tampermonkey-%2300485B.svg?style=for-the-badge&logo=tampermonkey&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![OpenSea](https://img.shields.io/badge/OpenSea-%232081E2.svg?style=for-the-badge&logo=opensea&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=SyanCode&theme=transparent&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SyanCode&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SyanCode&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+syan@debian:~$ cat now.txt
+Du web, du C, des serveurs et un peu de hardware.
+Mes projets tournent sur un serveur posé chez moi.
 
+syan@debian:~$ sudo rm -rf doutes/
+[sudo] Mot de passe de syan :
+```
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### `ls ~/projets`
 
----
-[![](https://visitcount.itsvg.in/api?id=SyanCode&icon=0&color=0)](https://visitcount.itsvg.in)
+<table>
+<tr>
+<td align="center" width="96"><a href="https://github.com/SyanCode/Mas"><img src="assets/mas.svg" width="56" height="56" alt="Logo Mas"></a></td>
+<td><b><a href="https://github.com/SyanCode/Mas">Mas</a></b><br>Vercel, mais sur ton propre serveur. Il adopte ce qui tourne déjà dessus et déploie depuis GitHub à chaque push.</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/SyanCode/HairclipSystem"><img src="assets/hairclip.svg" width="56" height="56" alt="Logo HairclipSystem"></a></td>
+<td><b><a href="https://github.com/SyanCode/HairclipSystem">HairclipSystem</a></b><br>Une barrette à cheveux avec un écran couleur. Firmware ESP32-S3, et une <a href="https://hairclip.sxncorp.fr">webapp</a> pour changer ce qu'elle affiche.</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/SyanCode/SixM"><img src="assets/sixm.svg" width="56" height="56" alt="Logo SixM"></a></td>
+<td><b><a href="https://github.com/SyanCode/SixM">SixM</a></b><br>Multijoueur, mods et serveurs perso dans un seul launcher, dans l'esprit de FiveM.</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/SyanCode/Cutweave"><img src="assets/cutweave.svg" width="56" height="56" alt="Logo Cutweave"></a></td>
+<td><b><a href="https://github.com/SyanCode/Cutweave">Cutweave</a></b><br>Du montage vidéo automatique sur Windows, 100 % local et sans aucune IA.</td>
+</tr>
+</table>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### `ls ~/projets/en-vrac`
+
+- [**Zinc**](https://github.com/SyanCode/Zinc) : un serveur IRC en Go, zéro dépendance, TLS obligatoire
+- [**Ardoise**](https://github.com/SyanCode/Ardoise) : la facturation open source pour micro-entrepreneurs français
+- [**GitWrapped**](https://github.com/SyanCode/GitWrapped) : ton année de code façon Wrapped, sans rien envoyer en ligne
+- [**mailmcp**](https://github.com/SyanCode/mailmcp) : branche ta boîte mail auto-hébergée à Claude
+- [**PolytrackTAS**](https://github.com/SyanCode/PolytrackTAS) : rejoue et améliore une run PolyTrack à la milliseconde près
+- [**examshell**](https://github.com/SyanCode/examshell) : un simulateur d'examen C pour s'entraîner comme à 42
+
+Pour lancer GitWrapped sur tes repos :
+
+```bash
+npx github:SyanCode/GitWrapped
+```
+
+### `cat stack.txt`
+
+[![Stack : TypeScript, Next.js, React, Node.js, Python, FastAPI, PHP, C, Go, Linux, Debian, nginx, Docker, Arduino](https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,py,fastapi,php,c,go,linux,debian,nginx,docker,arduino&theme=dark&perline=7)](https://skillicons.dev)
+
+### `ls ~/ailleurs`
+
+<table>
+<tr>
+<td align="center" width="96"><a href="https://sxnweb.fr"><img src="assets/sxn.svg" width="56" height="56" alt="Logo SXN Web"></a></td>
+<td><b><a href="https://sxnweb.fr">SXN Web</a></b><br>Je crée des sites pour les commerces locaux. Un projet ? <a href="mailto:syan@sxnweb.fr">syan@sxnweb.fr</a></td>
+</tr>
+</table>
+
+- **YouTube** : Backslash Sy, l'informatique expliquée simplement
+- **Twitch** : [Syxxnn_](https://twitch.tv/Syxxnn_)
+- **Instagram** : [syan.hb](https://instagram.com/syan.hb)
+
+```console
+syan@debian:~$ exit
+Il y a des tâches en cours.
+```
