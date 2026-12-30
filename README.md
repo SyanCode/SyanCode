@@ -64,7 +64,7 @@ npx github:SyanCode/GitWrapped
 </tr>
 </table>
 
-- **YouTube** : Backslash Sy, l'informatique expliquée simplement
+- **YouTube** : [Backslash Sy, l'informatique expliquée simplement](https://youtube.com/@BackslashSy)
 - **Instagram** : [syan.hb](https://instagram.com/syan.hb)
 
 ```console
